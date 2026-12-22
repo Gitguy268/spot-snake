@@ -18,11 +18,8 @@
 
 Spot is a two-year-old black labrador with a red collar. Lick biscuits to grow; gold ones score 5. Mind the fence, the flowers and your own tail.
 
-<!-- live-links -->
 **Live:** [gitguy268.github.io/spot-snake](https://gitguy268.github.io/spot-snake/) · [spot-snake.vercel.app](https://spot-snake.vercel.app)
-<!-- /live-links -->
 
-<!-- run-steps:start -->
 ## Run it locally, step by step
 
 1. **Get the code:**
@@ -33,7 +30,6 @@ Spot is a two-year-old black labrador with a red collar. Lick biscuits to grow; 
    ```
 
 2. **Open `index.html`** by double-clicking it. There is nothing to install or build.
-<!-- run-steps:end -->
 
 ## Play
 
